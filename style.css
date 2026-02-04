@@ -1,0 +1,111 @@
+
+.main{
+    gap:1rem;
+    padding: 1rem 1rem;
+}
+p,h1,h2{
+    font-family: sans-serif;
+}
+body{
+    height: 100%;
+}
+.row{
+    display: flex;
+}
+.column{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+.container{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    
+}
+
+.header_section{
+    padding: 0 1rem;
+    flex-grow: 3;
+}
+.button_section{
+    display: flex;
+    padding: 0 1rem;
+    align-items: center;
+    justify-content: flex-start;
+    flex-grow: 1;
+    gap:1rem;
+
+}
+
+.card{
+    width: (100%/3-(1rem*2)/3);
+    flex-grow: 1;
+    border-radius: 3rem;
+    padding:2rem 2rem ;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+
+    .plan{
+        line-height: 1px;
+        p{
+            font-size: 13px;
+        }
+    }
+    .price{
+        justify-content: center;
+        align-items:baseline;
+        gap: 2px;
+        .number{
+            font-size: 45px;
+        }
+    }
+    .promotion{
+        justify-content: center;
+        align-items:baseline;
+        gap:2px;
+        p{
+            font-size: 12px
+            
+        }
+        .sold{
+            background-color: rgb(210, 210, 210);
+            padding: 0.5rem ;
+            border-radius: 0.5rem;   
+        }
+    }
+}
+
+button{
+    padding: 0.8rem 0rem;
+    border-radius: 0.5rem;
+    color: white;
+    background-color: blue;
+    border-style: none;
+}
+
+.list_element{
+    align-items: baseline;
+    padding: 0 2rem;
+    .bi{
+        font-size: 1.2rem;
+    }
+}
+
+.card_2{
+    box-shadow: none;
+    h2{
+       color: white 
+    }
+    background-color: blue;
+    p:not(.sold)  {
+      color: white;
+    }
+    .bi{
+      color: white;  
+    }
+    button{
+        background-color: white;
+        color: black;
+    }
+}
