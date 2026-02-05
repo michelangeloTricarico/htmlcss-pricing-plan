@@ -25,22 +25,25 @@ body{
     
 }
 
-.header_section{
-    padding: 0 1rem;
-    flex-grow: 3;
-}
-.button_section{
-    display: flex;
-    padding: 0 1rem;
-    align-items: center;
-    justify-content: flex-start;
-    flex-grow: 1;
-    gap:1rem;
-
+.header_bar{
+    width:100% ;
+    .header_section{
+        padding: 0 1rem;
+        flex-grow: 3;
+    }
+    .button_section{
+        width:7rem ;
+        padding: 0 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        flex-grow: 1;
+        gap:1rem;
+    }
 }
 
 .card{
-    width: (100%/3-(1rem*2)/3);
+    width: calc(100%/3-(1rem*2)/3);
     flex-grow: 1;
     border-radius: 3rem;
     padding:2rem 2rem ;
@@ -107,5 +110,13 @@ button{
     button{
         background-color: white;
         color: black;
+    }
+}
+
+.list_options{
+    gap: 1rem;
+    flex-wrap: wrap;
+    .list_element{
+        flex-grow: 1;
     }
 }
